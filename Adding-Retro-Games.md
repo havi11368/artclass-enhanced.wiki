@@ -2,6 +2,7 @@
 ***
 # Where to find Retro Games
 Retro are found at public/assets/data/retros.js
+Games are not provided due to legal reasons.
 
 # Adding a New Retro Game
 Follow this format for adding a retro game.
@@ -23,4 +24,12 @@ Follow this format for adding a retro game.
 * The cover is the Background/game art that appears behind the game.
 * The cores are the emulator backend used to run the games. For example, `core: 'gba'` should be used when running a Game Boy Advance game.
 # Hosting Your Own Retro Games Server
-coming soon
+* Use either Node.js or Nginx to host the games server.
+* This guide assumes you're using Node.js and that you don't have a dedicated server.
+* This guide is lazily explained.
+## Node.js
+* Create a directory to hold your zip/game files in there.
+* Start the server
+* On your router settings, set a port fowarding rule to port 80.
+* Make the server script run everytime you turn on your computer.
+* Use a service like FreeDNS.afraid.org to give your IP address a domain name. [NOTE: It takes very long for FreeDNS to register the domain name (about an hour.)]
