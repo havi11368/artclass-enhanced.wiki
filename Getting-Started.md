@@ -1,10 +1,10 @@
 ![](https://github.com/havi11/artclass-enhanced/raw/main/public/assets/images/Readme-Icon.png)
-<h1>Getting Started</h1>
-<h2>Deploy to a Cloud Service</h2>
+---
+## Deploy to a Cloud Service
 Use one of the services in the README and follow the instructions provided on the service.
 > You currently cannot deploy Art Class to a static host, such as Netlify, Cloudflare Pages, or GitHub Pages. This feature is planned in a future update. Vercel does work - however, don't expect verification to work.
 
-<h2>Running Locally<h2>
+## Running Locally
 You need NodeJS and Git installed on your system.
 
 ````bash
