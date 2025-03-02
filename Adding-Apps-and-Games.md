@@ -27,5 +27,5 @@ Follow this format for adding a game.
     image: 'Icon link goes here.'
   },
 ````
-Ids should always be lowercase with no spaces, dashes, and underscores.
-If the app/game doesn't function properly, try adding `uv: false`. This disables Ultraviolet and allows the game to run without a proxy.
+* Ids should always be lowercase with no spaces, dashes, and underscores.
+* If the app/game doesn't function properly, try adding `uv: false`. This disables Ultraviolet and allows the game to run without a proxy.
