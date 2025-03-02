@@ -16,6 +16,7 @@ Follow this format for adding an app.
     'img': 'Cover image link goes here.'
 },
 ````
+Ids should always be lowercase with no spaces, dashes, and underscores.
 
 Follow this format for adding a game.
 ````js
