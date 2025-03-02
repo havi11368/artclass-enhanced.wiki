@@ -5,7 +5,7 @@ Use one of the services in the README and follow the instructions provided on th
 > You currently cannot deploy Art Class to a static host, such as Netlify, Cloudflare Pages, or GitHub Pages. This feature is planned in a future update. Vercel does work - however, don't expect verification to work.
 
 <h2>Running Locally<h2>
-You need [NodeJS](https://nodejs.org) and [Git](https://git-scm.com/download) installed on your system.
+You need NodeJS and Git installed on your system.
 
 ````bash
 git clone https://github.com/havi11/artclass-enhanced.git # Clone the repo
