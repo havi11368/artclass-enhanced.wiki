@@ -25,6 +25,8 @@ Follow this format for adding a retro game.
 * The URL should lead to a zip file or a known emulator format.
 * The cover is the Background/game art that appears behind the game.
 * The cores are the emulator backend used to run the games. For example, `core: 'gba'` should be used when running a Game Boy Advance game.
+# Compiling Cores
+Follow this guide: https://emulatorjs.org/docs4devs/buildingraw
 # Hosting Your Own Retro Games Server
 * Use either Node.js or Nginx to host the games server.
 * This guide assumes you're using Node.js and that you don't have a dedicated server.
@@ -35,5 +37,3 @@ Follow this format for adding a retro game.
 * On your router settings, set a port fowarding rule to port 80.
 * Make the server script run everytime you turn on your computer.
 * Use a service like FreeDNS.afraid.org to give your IP address a domain name. [NOTE: It takes very long for FreeDNS to register the domain name (about an hour.)]
-# Compiling Cores
-Follow this guide: https://emulatorjs.org/docs4devs/buildingraw
