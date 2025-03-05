@@ -1,10 +1,12 @@
 ![](https://github.com/havi11/artclass-enhanced/raw/main/public/assets/images/Readme-Icon.png)
 ***
-# Where to find Retro Games
-Retro are found at public/assets/data/retros.js
-Games are not provided due to legal reasons.
+
 
 # Adding a New Retro Game
+## Where to find Retro Games
+Retro are found at public/assets/data/retros.js
+Games are not provided due to legal reasons.
+## Game Format
 Follow this format for adding a retro game.
 ````js
 {
@@ -33,3 +35,5 @@ Follow this format for adding a retro game.
 * On your router settings, set a port fowarding rule to port 80.
 * Make the server script run everytime you turn on your computer.
 * Use a service like FreeDNS.afraid.org to give your IP address a domain name. [NOTE: It takes very long for FreeDNS to register the domain name (about an hour.)]
+# Compiling Cores
+Follow this guide: https://emulatorjs.org/docs4devs/buildingraw
